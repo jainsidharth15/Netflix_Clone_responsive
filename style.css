@@ -1,0 +1,412 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("assets/background_img.jpg");
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}
+
+.main .box {
+    background-color: black;
+    height: 100vh;
+    opacity: 0.75;
+    width: 100%;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    max-width: 80vw;
+    height: 90px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    width: 150px;
+    color: red;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Bree Serif", serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    margin-top: 90px;
+    padding: 0 30px;
+}
+
+.hero h1 {
+    font-weight: bolder;
+    font-size: 4rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+.hero p {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    margin-top: 10px;
+    background-color: transparent;
+    gap: 7px;
+
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 10px 35px;
+    font-size: 1rem;
+}
+
+.btn-red-sn {
+    background-color: red;
+    color: white;
+}
+
+.btn:hover{
+    opacity: 0.9;
+}
+
+.lang-btn {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid #777;
+    padding: 8px 18px;
+}
+
+.lang-btn img {
+    width: 12px;
+}
+
+.main input {
+    padding: 10px 35px;
+    font-size: 1rem;
+    width: 380px;
+    height: 32px;
+    color: white;
+    background: transparent;
+    border: 0.1px solid white;
+    border-radius: 5px;
+}
+
+.seperator {
+    height: 6px;
+    background-color: rgb(44, 46, 44);
+    position: relative;
+    z-index: 10;
+}
+
+.trending {
+    color: white;
+    padding: 50px 12%;
+}
+
+.trending h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.trending-movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    flex-direction: row;
+    margin-top: 10px;
+    max-width: 70vw;
+}
+
+.card {
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 220px;
+    height: 320px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.reasons {
+    background: black;
+    color: white;
+    padding: 50px 12%;
+}
+
+.reasons h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.reasons-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.reason-card {
+    flex: 1;
+
+    min-height: 280px;
+
+    padding: 25px 20px;
+    border-radius: 20px;
+
+    background: rgba(103, 23, 132, 0.644);
+    position: relative;
+}
+
+.reason-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.reason-card p {
+    color: #b3b3b3;
+    line-height: 1.4;
+    font-size: 1.1rem;
+}
+
+.reason-card img {
+    width: 70px;
+
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.faq {
+    color: white;
+    padding: 50px 12%;
+
+}
+
+.faq h2 {
+    text-align: left;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.faqbox {
+    display: flex;
+    font-size: 24px;
+    background-color: #2d2d2d;
+    color: white;
+    padding: 24px;
+    /* margin: 10px; */
+    /* max-width: 70vw; */
+    margin-bottom: 10px;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 1s ease-out;
+
+}
+
+.faqbox:hover {
+    background-color: #414141;
+}
+
+.ques {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.ques a {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 30px;
+}
+
+footer {
+    max-width: 70vw;
+    margin: auto;
+    padding: 60px 0 80px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-item {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px 40px;
+    margin-top: 30px;
+}
+
+.footer-item a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+}
+
+.country {
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+.captcha {
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 1000px) {
+
+    nav {
+        max-width: 90vw;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main input {
+        width: 280px;
+    }
+
+    .trending {
+        padding: 40px 8%;
+    }
+
+    .trending-movies {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .reasons-container {
+        flex-wrap: wrap;
+    }
+
+    .reason-card {
+        min-width: 280px;
+    }
+
+    .footer-item {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    nav {
+        max-width: 95vw;
+    }
+
+    nav img {
+        width: 100px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        margin-top: 60px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        max-width: 90vw;
+    }
+
+    .hero p {
+        font-size: 0.8rem;
+    }
+
+    .main input {
+        width: 250px;
+    }
+
+    .btn-red {
+        width: 250px;
+    }
+
+    .trending h2,
+    .reasons h2,
+    .faq h2 {
+        font-size: 1.5rem;
+    }
+
+    .card img {
+        width: 180px;
+        height: 260px;
+    }
+
+    .card span {
+        font-size: 4rem;
+        left: -15px;
+    }
+
+    .reason-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .reason-card p {
+        font-size: 0.9rem;
+    }
+
+    .faqbox {
+        font-size: 18px;
+        padding: 18px;
+    }
+
+    footer {
+        max-width: 90vw;
+    }
+
+    .footer-item {
+        grid-template-columns: 1fr;
+    }
+}
